@@ -1,0 +1,20 @@
+{
+  "organization": "Your Club",
+  "title": "Club Leadership Election Runner",
+  "season": "2026",
+  "positions": [
+    "President",
+    "Vice President",
+    "Treasurer",
+    "Secretary"
+  ],
+  "defaultFlow": "President: Candidate A, Candidate B\nVice President: Candidate C, Candidate D\nTreasurer: Candidate E, Candidate F\nSecretary: Candidate G, Candidate H",
+  "theme": {
+    "primary": "#2563eb",
+    "primaryDark": "#1e3a8a",
+    "accent": "#d97706",
+    "success": "#0f766e",
+    "background": "#f7f7fb",
+    "ink": "#1f2937"
+  }
+}
